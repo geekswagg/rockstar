@@ -9,7 +9,7 @@
   "dependencies": {
     "browserify": "^16.2.3",
     "chai": "^4.2.0",
-    "gh-pages": "^2.0.1",
+    "gh-pages": "^2.2.0",
     "pegjs": "^0.10.0",
     "readline-sync": "^1.4.9"
   },
